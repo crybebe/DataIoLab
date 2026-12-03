@@ -1,0 +1,7 @@
+[
+  {"id": 1, "name": "Нормальний", "category": "Дім", "price": 10, "quantity": 1, "addedDate": "2025-01-01"},
+  "просто рядок",
+  {"id": "abc", "name": "Id не число", "category": "Дім", "price": 10, "quantity": 1, "addedDate": "2025-01-01"},
+  {"id": 3, "name": "Немає ціни", "category": "Дім", "quantity": 1, "addedDate": "2025-01-01"},
+  {"id": 4, "name": "Null у ціні", "category": "Дім", "price": null, "quantity": 1, "addedDate": "2025-01-01"}
+]
